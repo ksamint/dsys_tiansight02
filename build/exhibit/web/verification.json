@@ -2,10 +2,10 @@
   "schema": "tiansight.pdf-verification/2",
   "deckId": "exhibit",
   "profile": "web",
-  "contentVersion": "4d81fcc621ee4384ba6436c3438c4f842262d090e0cb74526c423d3bb8a01fbc",
+  "contentVersion": "6a8d2c3a8bca6cbe9e9503e85951b1492a03c95149cc95467eef82aa7b09dc7e",
   "systemVersion": "2026.10.21-e0a760",
-  "htmlSha256": "e92e6d3a32433bc4af4e7bffdfe53d9fa50550e99adbc1673955fd8fdd6304b0",
-  "pdfSha256": "82d8110129137b99cd90e099653a50fca0ce160e0d4a5f07f96498d405c496f1",
+  "htmlSha256": "089573531617aef2ba6e8e46e17dd56b35fff69b22d0168bd46e046472b3f635",
+  "pdfSha256": "3bf539b40c4347aac41c20694e923410b8a3a424da37bd36cf06ef1fd9adb800",
   "pageCount": 26,
   "pages": [
     {
@@ -14,7 +14,7 @@
       "characters": 110,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 1.682
+      "meanPixelDifference": 2.428
     },
     {
       "page": 2,
@@ -22,7 +22,7 @@
       "characters": 220,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 2.831
+      "meanPixelDifference": 2.847
     },
     {
       "page": 3,
@@ -142,7 +142,7 @@
       "characters": 167,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 2.711
+      "meanPixelDifference": 2.712
     },
     {
       "page": 18,

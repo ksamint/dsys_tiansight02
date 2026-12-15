@@ -2,9 +2,9 @@
   "schema": "tiansight.artifact/2",
   "deckId": "intro",
   "profile": "client",
-  "contentVersion": "86f47b0445783d6f36380f74e5a2c61f0b57c6736caab9aa3f846d433532284b",
+  "contentVersion": "cd03d0e95f12b6aa5f3595d9f0c33761f916f26342bff164e0d4e9630ab06eb2",
   "systemVersion": "2026.10.21-e0a760",
-  "htmlSha256": "5c20796506794841d3948a594977a77c2beb20337a887c59d7d48310fb81cd84",
+  "htmlSha256": "76a3374495782bc35c67eb07b940cf522607b24d3348bf474b43bab9ef96fbf2",
   "params": {
     "date": "2026-09-27"
   },

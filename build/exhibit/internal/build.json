@@ -2,9 +2,9 @@
   "schema": "tiansight.artifact/2",
   "deckId": "exhibit",
   "profile": "internal",
-  "contentVersion": "4d81fcc621ee4384ba6436c3438c4f842262d090e0cb74526c423d3bb8a01fbc",
+  "contentVersion": "6a8d2c3a8bca6cbe9e9503e85951b1492a03c95149cc95467eef82aa7b09dc7e",
   "systemVersion": "2026.10.21-e0a760",
-  "htmlSha256": "5a2ed5eb0a86e93c02e2fa54bcb6910e349d031bafb4d73c209af8fdb592d00a",
+  "htmlSha256": "8bd610e0ae4844474fe60c7a8e115bbbd4ea7c4492413273e97f6e540ee31c0b",
   "params": {
     "date": "2026-10"
   },

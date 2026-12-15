@@ -2,10 +2,10 @@
   "schema": "tiansight.pdf-verification/2",
   "deckId": "intro",
   "profile": "web",
-  "contentVersion": "86f47b0445783d6f36380f74e5a2c61f0b57c6736caab9aa3f846d433532284b",
+  "contentVersion": "cd03d0e95f12b6aa5f3595d9f0c33761f916f26342bff164e0d4e9630ab06eb2",
   "systemVersion": "2026.10.21-e0a760",
-  "htmlSha256": "39d1eb0a8f6f38f17f7e09b3353c4ddbf8806c3d4fbd17a8bcb40d59676838da",
-  "pdfSha256": "5857e131d4903c561f94cda711bd4b47f16a4a1c6df50b61f60631258582f19d",
+  "htmlSha256": "b1407bd82e39e606e3fce1e5f76eac9a8b8028ddda1898e05a8d4a488ece6cc6",
+  "pdfSha256": "bcc9f3cc1e9716971a9eae874cc88eec14796eeb67c495da567fe3c879ceacf9",
   "pageCount": 48,
   "pages": [
     {
@@ -70,7 +70,7 @@
       "characters": 242,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 2.996
+      "meanPixelDifference": 2.997
     },
     {
       "page": 9,
@@ -78,7 +78,7 @@
       "characters": 225,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 3.039
+      "meanPixelDifference": 3.04
     },
     {
       "page": 10,
@@ -86,7 +86,7 @@
       "characters": 230,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 2.944
+      "meanPixelDifference": 2.945
     },
     {
       "page": 11,
@@ -94,7 +94,7 @@
       "characters": 240,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 3.073
+      "meanPixelDifference": 3.075
     },
     {
       "page": 12,
@@ -102,7 +102,7 @@
       "characters": 195,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 2.655
+      "meanPixelDifference": 2.657
     },
     {
       "page": 13,
@@ -166,7 +166,7 @@
       "characters": 285,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 2.487
+      "meanPixelDifference": 2.488
     },
     {
       "page": 21,
@@ -222,7 +222,7 @@
       "characters": 275,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 2.759
+      "meanPixelDifference": 2.764
     },
     {
       "page": 28,
@@ -270,7 +270,7 @@
       "characters": 346,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 3.21
+      "meanPixelDifference": 3.211
     },
     {
       "page": 34,
@@ -374,7 +374,7 @@
       "characters": 224,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 2.827
+      "meanPixelDifference": 2.83
     },
     {
       "page": 47,

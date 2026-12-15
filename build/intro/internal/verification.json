@@ -2,10 +2,10 @@
   "schema": "tiansight.pdf-verification/2",
   "deckId": "intro",
   "profile": "internal",
-  "contentVersion": "86f47b0445783d6f36380f74e5a2c61f0b57c6736caab9aa3f846d433532284b",
+  "contentVersion": "cd03d0e95f12b6aa5f3595d9f0c33761f916f26342bff164e0d4e9630ab06eb2",
   "systemVersion": "2026.10.21-e0a760",
-  "htmlSha256": "6a497545a4f50e54f4a8e91a5c2d4945dca4966c13d0cd13d4940c71f016626f",
-  "pdfSha256": "0fd6e4dd958ee656134a670883216980ed575f18b1742d144b593445b7f15960",
+  "htmlSha256": "0f946f7612534263d06132f04fdf7530002b2dbce6a0321570157ce800cfef90",
+  "pdfSha256": "26b0f65cb9a91a20a067ddf61e320c3c2280852611e1056889f8a4e1ec939a43",
   "pageCount": 57,
   "pages": [
     {
@@ -94,7 +94,7 @@
       "characters": 227,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 2.771
+      "meanPixelDifference": 2.772
     },
     {
       "page": 12,
@@ -102,7 +102,7 @@
       "characters": 225,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 3.036
+      "meanPixelDifference": 3.038
     },
     {
       "page": 13,
@@ -110,7 +110,7 @@
       "characters": 235,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 2.779
+      "meanPixelDifference": 2.781
     },
     {
       "page": 14,
@@ -118,7 +118,7 @@
       "characters": 230,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 2.946
+      "meanPixelDifference": 2.947
     },
     {
       "page": 15,
@@ -126,7 +126,7 @@
       "characters": 219,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 2.794
+      "meanPixelDifference": 2.795
     },
     {
       "page": 16,
@@ -134,7 +134,7 @@
       "characters": 240,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 3.072
+      "meanPixelDifference": 3.074
     },
     {
       "page": 17,
@@ -142,7 +142,7 @@
       "characters": 255,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 2.838
+      "meanPixelDifference": 2.84
     },
     {
       "page": 18,
@@ -150,7 +150,7 @@
       "characters": 195,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 2.655
+      "meanPixelDifference": 2.657
     },
     {
       "page": 19,
@@ -222,7 +222,7 @@
       "characters": 285,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 2.49
+      "meanPixelDifference": 2.491
     },
     {
       "page": 28,
@@ -278,7 +278,7 @@
       "characters": 275,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 2.759
+      "meanPixelDifference": 2.764
     },
     {
       "page": 35,
@@ -294,7 +294,7 @@
       "characters": 326,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 2.435
+      "meanPixelDifference": 2.436
     },
     {
       "page": 37,
@@ -334,7 +334,7 @@
       "characters": 346,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 3.212
+      "meanPixelDifference": 3.213
     },
     {
       "page": 42,
@@ -446,7 +446,7 @@
       "characters": 224,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 2.829
+      "meanPixelDifference": 2.832
     },
     {
       "page": 56,

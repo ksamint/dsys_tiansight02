@@ -6,7 +6,7 @@
       "id": "exhibit",
       "title": "餐饮展陈与厨房设计",
       "status": "maintained",
-      "contentVersion": "4d81fcc621ee4384ba6436c3438c4f842262d090e0cb74526c423d3bb8a01fbc",
+      "contentVersion": "6a8d2c3a8bca6cbe9e9503e85951b1492a03c95149cc95467eef82aa7b09dc7e",
       "systemVersion": "2026.10.21-e0a760",
       "profiles": [
         "internal",
@@ -303,7 +303,7 @@
         }
       ],
       "latestBuilt": {
-        "contentVersion": "4d81fcc621ee4384ba6436c3438c4f842262d090e0cb74526c423d3bb8a01fbc",
+        "contentVersion": "6a8d2c3a8bca6cbe9e9503e85951b1492a03c95149cc95467eef82aa7b09dc7e",
         "systemVersion": "2026.10.21-e0a760",
         "builtAt": "2026-10-21T06:08:10Z",
         "path": "build/exhibit/",
@@ -322,18 +322,13 @@
           }
         }
       },
-      "latestApproved": {
-        "contentVersion": "4d81fcc621ee4384ba6436c3438c4f842262d090e0cb74526c423d3bb8a01fbc",
-        "systemVersion": "2026.10.21-e0a760",
-        "approvedAt": "2026-10-22",
-        "by": "production-review"
-      }
+      "latestApproved": null
     },
     {
       "id": "intro",
       "title": "企业介绍",
       "status": "maintained",
-      "contentVersion": "86f47b0445783d6f36380f74e5a2c61f0b57c6736caab9aa3f846d433532284b",
+      "contentVersion": "cd03d0e95f12b6aa5f3595d9f0c33761f916f26342bff164e0d4e9630ab06eb2",
       "systemVersion": "2026.10.21-e0a760",
       "profiles": [
         "internal",
@@ -742,7 +737,7 @@
         }
       ],
       "latestBuilt": {
-        "contentVersion": "86f47b0445783d6f36380f74e5a2c61f0b57c6736caab9aa3f846d433532284b",
+        "contentVersion": "cd03d0e95f12b6aa5f3595d9f0c33761f916f26342bff164e0d4e9630ab06eb2",
         "systemVersion": "2026.10.21-e0a760",
         "builtAt": "2026-10-21T06:08:10Z",
         "path": "build/intro/",
@@ -767,7 +762,7 @@
       "id": "kitchen",
       "title": "侍天厨政专项介绍",
       "status": "planned",
-      "contentVersion": "86624a58b9319ece47f83873bcb3410398163971ed53a385d4b0c531ae5e7367",
+      "contentVersion": "814f54590413d7f36c46ed81be90f43abffa00119a1e6f1c8c971d39208ab4ab",
       "systemVersion": "2026.10.21-e0a760",
       "profiles": [
         "internal",
@@ -1147,7 +1142,7 @@
       "id": "sales",
       "title": "侍天 TIANSIGHT 销售提案",
       "status": "maintained",
-      "contentVersion": "a87a09ae9d2b11b268fd3efecb3884f4d50c11c6e137ec1bdd64cace94eaab91",
+      "contentVersion": "e6d21a2db6d372dd14b6efe31ef3808f8ecd1910be8753f9aa0fbbbfc9484fec",
       "systemVersion": "2026.10.21-e0a760",
       "profiles": [
         "internal",
@@ -1290,7 +1285,7 @@
         }
       ],
       "latestBuilt": {
-        "contentVersion": "a87a09ae9d2b11b268fd3efecb3884f4d50c11c6e137ec1bdd64cace94eaab91",
+        "contentVersion": "e6d21a2db6d372dd14b6efe31ef3808f8ecd1910be8753f9aa0fbbbfc9484fec",
         "systemVersion": "2026.10.21-e0a760",
         "builtAt": "2026-10-21T06:08:10Z",
         "path": "build/sales/",

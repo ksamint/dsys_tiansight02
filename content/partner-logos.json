@@ -1,0 +1,80 @@
+{
+  "schema": "tiansight.partner-logos/1",
+  "note": "伙伴品牌 logo 库：已确认可对外使用的伙伴 logo。伙伴墙（content/partners.json）从中选用；新增 logo 上墙前需业主确认，并重新审批相关 deck。",
+  "logos": [
+    {
+      "name": "苏帮袁",
+      "src": {
+        "$asset": "assets/partners/subangyuan.png"
+      },
+      "onWall": true
+    },
+    {
+      "name": "清水亭",
+      "src": {
+        "$asset": "assets/partners/qingshuiting.png"
+      },
+      "onWall": true
+    },
+    {
+      "name": "3699 河鲜小馆",
+      "src": {
+        "$asset": "assets/partners/3699.png"
+      },
+      "onWall": true
+    },
+    {
+      "name": "游园京梦",
+      "src": {
+        "$asset": "assets/partners/youyuanjingmeng.png"
+      },
+      "onWall": true
+    },
+    {
+      "name": "吴裕泰",
+      "src": {
+        "$asset": "assets/partners/wuyutai.png"
+      },
+      "onWall": true
+    },
+    {
+      "name": "韵 1980 新派淮扬菜",
+      "src": {
+        "$asset": "assets/partners/yun1980.png"
+      },
+      "onWall": true
+    },
+    {
+      "name": "潮发潮汕牛肉",
+      "src": {
+        "$asset": "assets/partners/chaofa.png"
+      },
+      "onWall": true
+    },
+    {
+      "name": "石头先生",
+      "src": {
+        "$asset": "assets/partners/shitou.png"
+      },
+      "onWall": true
+    },
+    {
+      "name": "蔡澜港式点心专门店",
+      "src": {
+        "$asset": "assets/partners/cailan.png"
+      },
+      "onWall": false,
+      "added": "2026-12-15",
+      "source": "业主提供"
+    },
+    {
+      "name": "陶陶居",
+      "src": {
+        "$asset": "assets/partners/taotaoju.png"
+      },
+      "onWall": false,
+      "added": "2026-12-15",
+      "source": "业主提供"
+    }
+  ]
+}

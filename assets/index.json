@@ -820,7 +820,24 @@
       },
       "usedBy": [
         "brand:dist/components/2026.10.21-e0a760/manifest.json",
+        "content/partner-logos.json",
         "partner:content/partners.json"
+      ]
+    },
+    {
+      "path": "assets/partners/cailan.png",
+      "sha256": "0501ce03bddb1f3ed9c0977df83c15f7df8266d22942a5fd49ab47d8b6f0a590",
+      "kind": "partners",
+      "source": "assets/partners/cailan.png",
+      "sources": [
+        "assets/partners/cailan.png"
+      ],
+      "approval": {
+        "by": "owner",
+        "record": "CHANGELOG.md v0.7"
+      },
+      "usedBy": [
+        "content/partner-logos.json"
       ]
     },
     {
@@ -838,6 +855,7 @@
       "usedBy": [
         "brand:dist/components/2026.10.21-e0a760/manifest.json",
         "case-05",
+        "content/partner-logos.json",
         "partner:content/partners.json"
       ]
     },
@@ -856,6 +874,7 @@
       "usedBy": [
         "brand:dist/components/2026.10.21-e0a760/manifest.json",
         "case-02",
+        "content/partner-logos.json",
         "partner:content/partners.json"
       ]
     },
@@ -875,6 +894,7 @@
         "brand:dist/components/2026.10.21-e0a760/manifest.json",
         "case-01",
         "case-03",
+        "content/partner-logos.json",
         "partner:content/partners.json"
       ]
     },
@@ -893,7 +913,24 @@
       "usedBy": [
         "brand:dist/components/2026.10.21-e0a760/manifest.json",
         "case-04",
+        "content/partner-logos.json",
         "partner:content/partners.json"
+      ]
+    },
+    {
+      "path": "assets/partners/taotaoju.png",
+      "sha256": "60a288b9fc6e854cda5a97d413a5d9a139fd59db8f65374f75ab982fc6597483",
+      "kind": "partners",
+      "source": "assets/partners/taotaoju.png",
+      "sources": [
+        "assets/partners/taotaoju.png"
+      ],
+      "approval": {
+        "by": "owner",
+        "record": "CHANGELOG.md v0.7"
+      },
+      "usedBy": [
+        "content/partner-logos.json"
       ]
     },
     {
@@ -911,6 +948,7 @@
       "usedBy": [
         "brand:dist/components/2026.10.21-e0a760/manifest.json",
         "case-08",
+        "content/partner-logos.json",
         "partner:content/partners.json"
       ]
     },
@@ -929,6 +967,7 @@
       "usedBy": [
         "brand:dist/components/2026.10.21-e0a760/manifest.json",
         "case-06",
+        "content/partner-logos.json",
         "partner:content/partners.json"
       ]
     },
@@ -947,6 +986,7 @@
       "usedBy": [
         "brand:dist/components/2026.10.21-e0a760/manifest.json",
         "case-07",
+        "content/partner-logos.json",
         "partner:content/partners.json"
       ]
     },

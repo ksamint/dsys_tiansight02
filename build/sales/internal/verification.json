@@ -2,10 +2,10 @@
   "schema": "tiansight.pdf-verification/2",
   "deckId": "sales",
   "profile": "internal",
-  "contentVersion": "a87a09ae9d2b11b268fd3efecb3884f4d50c11c6e137ec1bdd64cace94eaab91",
+  "contentVersion": "e6d21a2db6d372dd14b6efe31ef3808f8ecd1910be8753f9aa0fbbbfc9484fec",
   "systemVersion": "2026.10.21-e0a760",
-  "htmlSha256": "60ecd240689984ce4e5fdb6ef6727260bd09816cd98cddcfa110474e39dcaa0a",
-  "pdfSha256": "56e7ae0087420f9ba17532f7e90788edc8d97ecf4fa69a4db402cc9f3b77a5aa",
+  "htmlSha256": "488da8c647ddd050017270326f95873a25b543ca2a1511baa3ca1e1d27471c7d",
+  "pdfSha256": "22844ed8a02c35f0b4b627aa2665c035a100199eaf4ded4362ca85c0a2ad763c",
   "pageCount": 19,
   "pages": [
     {
@@ -110,7 +110,7 @@
       "characters": 285,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 2.49
+      "meanPixelDifference": 2.491
     },
     {
       "page": 14,
@@ -134,7 +134,7 @@
       "characters": 326,
       "textMatches": true,
       "clippedWords": 0,
-      "meanPixelDifference": 2.436
+      "meanPixelDifference": 2.437
     },
     {
       "page": 17,

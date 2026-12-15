@@ -884,6 +884,11 @@
       "sha256": "e2ce139afafeb7dd1ace434421a0f904b80e303169525dcb1213b187216a4ab8"
     },
     {
+      "path": "assets/partners/cailan.png",
+      "bytes": 63596,
+      "sha256": "0501ce03bddb1f3ed9c0977df83c15f7df8266d22942a5fd49ab47d8b6f0a590"
+    },
+    {
       "path": "assets/partners/chaofa.png",
       "bytes": 29943,
       "sha256": "387fd1b8d75d1f514fea30877533bfff9e8de2481619f28b49faf4f8b7c40b8a"
@@ -902,6 +907,11 @@
       "path": "assets/partners/subangyuan.png",
       "bytes": 16822,
       "sha256": "bfea44bfd8eefbed90059a84fe949f92e83e9043ced5bb262a6134e70844db24"
+    },
+    {
+      "path": "assets/partners/taotaoju.png",
+      "bytes": 135806,
+      "sha256": "60a288b9fc6e854cda5a97d413a5d9a139fd59db8f65374f75ab982fc6597483"
     },
     {
       "path": "assets/partners/wuyutai.png",

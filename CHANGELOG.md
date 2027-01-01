@@ -2,6 +2,10 @@
 
 Versions follow the published brand guide. The system version is in `brand/VERSION`.
 
+## v0.7 · 2027-01-01 · Skills
+
+- Remove `tiansight-contract-annex`: its one copy now lives in the private ksamint/ksaskill01, the source of truth for shared skills.
+
 ## v0.7 · 2026-11-13 · Business cards
 
 - `people/namecards.html` follows the dsys_xiding01 card system: one shared front (mark, 智慧领航者, alliance line) and one personal back per founder (边江, 郭峰), 90 × 54 mm trim, 3 mm bleed, 4 mm safe area, one 6 mm margin, hanging one-letter labels (M 电话, 微 微信, E 邮箱, W 官网), two-character names opened to three-character width, a guides toggle, and 96 × 60 mm print pages. Cards render from `cards` in `people/people.json`; contact lines are placeholders until the founders confirm them; no address line yet.

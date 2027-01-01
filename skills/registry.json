@@ -17,21 +17,6 @@
       "role": "proposal narrative and value model (brand-neutral)"
     },
     {
-      "name": "tiansight-contract-annex",
-      "version": "1.2.0",
-      "localSha256": "62313cecec0223025d73ce4f1f63a91d7f01fd86b9ccd4f1da6390343c801ca8",
-      "origin": "claude.ai plugin skill",
-      "upstream": {
-        "skillId": "skill_01S8MEUhwcDs4YREJzRmfQ2N",
-        "pluginId": "plugin_016vUpF76suNZrK4v4pykcVt",
-        "updatedAt": "2026-11-06T03:20:13.225007Z",
-        "sha256": "a61e56d4228c821671e94a2218f52174707b7ca8fe837a53e058966c126423fc",
-        "syncedOn": "2026-11-06"
-      },
-      "localChanges": "client contract name in examples replaced by a placeholder",
-      "role": "signable Word contract annex"
-    },
-    {
       "name": "ts-data-provenance",
       "version": "1.0.0",
       "localSha256": "3dcc00eb6f4f52a46b51245b2afea40d7ce786ba984dd9bcb8aaa03c63800235",
